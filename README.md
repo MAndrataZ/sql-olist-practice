@@ -32,7 +32,7 @@ sql-olist-practice/
 
 | Hari | Topik | Status | Catatan |
 |------|-------|--------|---------|
-| 1 | SELECT, WHERE, ORDER BY, LIMIT, DISTINCT | Selesai | [notes](notes/day-01.md) · [query](practice/day-01.sql) |
+| 1 | SELECT, WHERE, ORDER BY, LIMIT, DISTINCT | Selesai | [notes](notes/day-01.md) · [query](practice/parctice_and_exam_day1.sql) |
 | 2 | Fungsi agregat, GROUP BY, HAVING | Belum | |
 | 3 | JOIN | Belum | |
 | 4 | Subquery dan CTE | Belum | |
